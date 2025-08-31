@@ -1,0 +1,16 @@
+.DS_*
+/node_modules/
+*.tsbuildinfo
+
+# React Router
+/.react-router/
+/build/
+/dist/
+.env
+!.env.example
+
+# SQLite files
+*.db
+*.sqlite
+*.sqlite3
+*.db-journal
